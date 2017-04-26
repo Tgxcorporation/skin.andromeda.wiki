@@ -1,5 +1,5 @@
 ## Andromeda skin for Kodi
-Minimal skin designed for Full HD TV screens.
+Minimalist skin optimized for Full HD TV screens.
 
 ![](http://imgur.com/S8HUjaw.jpg)
 
