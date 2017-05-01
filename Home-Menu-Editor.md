@@ -35,7 +35,7 @@ You can now customize the Youtube shortcut deeper. This is optional:
 - You have the firt item in the home menu called "My Videos on Youtube" with a customized icon and background and a submenu with one item. If you click on the submenu item, you will see your smart playlist.
 
 #### Widgets
-Widgets are placed above the main menu items and provide info about the recently added items in your library and more. Widgets must be enabled in skin settings for them to work: Settings -> Skin Settings -> Home -> Set "Enable Home shelf" to Yes.
+Widgets are placed below the main menu items and provide info about the recently added items in your library and more. Widgets must be enabled in skin settings for them to work: Settings -> Skin Settings -> Home -> Set "Enable Home shelf" to Yes.
  
 Available widget types are: Favourites, Add-ons, Movies, Concerts, Clips, TvShows and Music.
 
