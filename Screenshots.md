@@ -14,8 +14,6 @@
 
 ![](http://imgur.com/ffgHUVq.jpg)
 
-![](http://imgur.com/ffgHUVq.jpg)
-
 ![](http://imgur.com/eoW3RrD.jpg)
 
 ![](http://imgur.com/QoNLbEQ.jpg)
