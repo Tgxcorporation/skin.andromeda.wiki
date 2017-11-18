@@ -15,6 +15,8 @@ If you can't wait for the official skin update in Kodi add-on repository, you ca
     * OpenELEC -> /storage/.kodi/addons/packages/
     * Windows XP, 7, 8, 10 -> %appdata%\kodi\addons\packages\
 
-- Download the zipped skin for **KODI 17 KRYPTON** from https://github.com/Tgxcorporation/skin.andromeda/archive/master.zip
+- Download the zipped skin for **KODI 18 LEYA** from https://github.com/Tgxcorporation/skin.andromeda/archive/master.zip
+
+- Download the zipped skin for **KODI 17 KRYPTON** from https://github.com/Tgxcorporation/skin.blackglassnova/archive/krypton.zip
 
 - Start Kodi and go to Settings -> Add-ons and select "Install from zipped file". Browse for the file downloaded in the previous point and press "ok". The updated skin should install.
