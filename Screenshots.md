@@ -1,6 +1,6 @@
 ![](http://imgur.com/ojqMel6.jpg)
 
-![](http://imgur.com/S8HUjaw.jpg)
+![](https://github.com/Tgxcorporation/skin.andromeda/raw/master/screenshots/screenshot01.jpg)
 
 ![](http://imgur.com/yOjskMJ.jpg)
 
